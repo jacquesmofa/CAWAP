@@ -46,3 +46,4 @@ Everything client-facing is in `src/content/` and editable in both editors:
 - No new hard-coded client text, images or links in components: put them in `src/content/`.
 - Never push without a passing build. Never commit secrets.
 - Design changes need the owner's approval; this site keeps its own brand identity, recorded in `brand-dna.md`.
+- Commits and pull requests: author is Jacques Mofa <245858745+jacquesmofa@users.noreply.github.com>. No co-author, session or tool attribution lines in commit messages or pull request descriptions (owner decision, 28 Nov 2026).
