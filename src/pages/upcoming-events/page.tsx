@@ -50,7 +50,7 @@ const UpcomingEventsPage = () => {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=exciting%20upcoming%20community%20events%20calendar%20with%20diverse%20people%20planning%20activities%2C%20vibrant%20event%20planning%20atmosphere%20with%20colorful%20decorations%20and%20schedules%2C%20professional%20photography%20showing%20community%20engagement%20and%20anticipation%2C%20bright%20modern%20space%20with%20event%20posters%20and%20enthusiastic%20volunteers&width=1920&height=400&seq=upcoming-events-hero&orientation=landscape')`,
+            backgroundImage: `url('https://images.pexels.com/photos/14831762/pexels-photo-14831762.jpeg?auto=compress&cs=tinysrgb&w=1920')`,
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#26194f]/80 via-[#26194f]/60 to-[#26194f]/80" />

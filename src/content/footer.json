@@ -11,7 +11,7 @@
       "link": "/programs"
     },
     {
-      "label": "Food Bank",
+      "label": "Golden Basket Food Bank",
       "link": "/food-bank"
     },
     {
@@ -30,23 +30,23 @@
   "programsTitle": "Programs",
   "programLinks": [
     {
-      "label": "Youth Leadership",
+      "label": "RiseUp Youth Leaders",
       "link": "/youth-leadership"
     },
     {
-      "label": "Women Empowerment",
+      "label": "Purple Rise Women's Empowerment",
       "link": "/women-empowerment"
     },
     {
-      "label": "Disability Inclusion - Mental Health",
+      "label": "Mind Matters Circle",
       "link": "/mental-health"
     },
     {
-      "label": "Financial Literacy",
+      "label": "Money Wise Women",
       "link": "/financial-literacy"
     },
     {
-      "label": "Newcomers Settlement",
+      "label": "Welcome Home Settlement",
       "link": "/newcomers-settlement-program"
     },
     {

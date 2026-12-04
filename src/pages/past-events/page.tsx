@@ -17,7 +17,7 @@ const EventsPage = () => {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://readdy.ai/api/search-image?query=vibrant%20community%20events%20showcase%20with%20diverse%20people%20celebrating%20achievements%20and%20memorable%20moments%2C%20photo%20collage%20of%20past%20programs%20and%20celebrations%2C%20professional%20photography%20showing%20joy%20success%20and%20community%20spirit%2C%20warm%20lighting%20with%20nostalgic%20atmosphere&width=1920&height=400&seq=past-events-hero&orientation=landscape')`,
+            backgroundImage: `url('https://images.pexels.com/photos/16617569/pexels-photo-16617569.jpeg?auto=compress&cs=tinysrgb&w=1920')`,
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#26194f]/80 via-[#26194f]/60 to-[#26194f]/80" />
@@ -48,9 +48,6 @@ const EventsPage = () => {
                           alt={flyer.title}
                           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                         />
-                        <div className="absolute top-4 right-4 bg-gray-800 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
-                          {new Date(flyer.date).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}
-                        </div>
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                       </div>
                       <div className="p-6">

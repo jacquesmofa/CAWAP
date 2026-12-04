@@ -40,11 +40,11 @@
           "lng": -79.7624
         },
         "programs": [
-          "Youth Leadership",
-          "Food Bank",
-          "Women Empowerment",
-          "Mental Health",
-          "JavaScript Program"
+          "RiseUp Youth Leaders",
+          "Golden Basket Food Bank",
+          "Purple Rise Women's Empowerment",
+          "Mind Matters Circle",
+          "Code Queens"
         ],
         "impact": 850,
         "color": "#3c1053"
@@ -58,9 +58,9 @@
         },
         "programs": [
           "Heart-Wise Seniors",
-          "Cultural Events",
-          "Newcomers Settlement",
-          "Financial Literacy"
+          "Roots & Rhythm Festival",
+          "Welcome Home Settlement",
+          "Money Wise Women"
         ],
         "impact": 520,
         "color": "#5a1a7a"
@@ -74,9 +74,9 @@
         },
         "programs": [
           "Capital G-Girls",
-          "Children Summer Camp",
-          "Women Empowerment",
-          "Mental Health"
+          "Sun Seekers Summer Camp",
+          "Purple Rise Women's Empowerment",
+          "Mind Matters Circle"
         ],
         "impact": 450,
         "color": "#c9b037"
@@ -89,10 +89,10 @@
           "lng": -79.4983
         },
         "programs": [
-          "Youth Leadership",
-          "Cultural Events",
-          "Food Bank",
-          "Newcomers Settlement"
+          "RiseUp Youth Leaders",
+          "Roots & Rhythm Festival",
+          "Golden Basket Food Bank",
+          "Welcome Home Settlement"
         ],
         "impact": 380,
         "color": "#d4c050"
@@ -105,10 +105,10 @@
           "lng": -79.7599
         },
         "programs": [
-          "JavaScript Program",
-          "Financial Literacy",
-          "Women Empowerment",
-          "Mental Health"
+          "Code Queens",
+          "Money Wise Women",
+          "Purple Rise Women's Empowerment",
+          "Mind Matters Circle"
         ],
         "impact": 300,
         "color": "#3c1053"
@@ -118,7 +118,7 @@
   "smartSearch": {
     "searchableContent": [
       {
-        "title": "Youth Leadership Program",
+        "title": "RiseUp Youth Leaders",
         "description": "Nurturing the boundless potential of our youth",
         "path": "/youth-leadership",
         "category": "program"
@@ -142,7 +142,7 @@
         "category": "program"
       },
       {
-        "title": "Children Summer Camp",
+        "title": "Sun Seekers Summer Camp",
         "description": "Affordable and enchanting summer camp for children",
         "path": "/children-summer-camp",
         "category": "program"
@@ -154,43 +154,43 @@
         "category": "program"
       },
       {
-        "title": "Food Bank",
+        "title": "Golden Basket Food Bank",
         "description": "Access to nutritious food for our community",
         "path": "/food-bank",
         "category": "program"
       },
       {
-        "title": "Women Empowerment",
+        "title": "Purple Rise Women's Empowerment",
         "description": "Equipping women with skills and confidence",
         "path": "/women-empowerment",
         "category": "program"
       },
       {
-        "title": "JavaScript Program",
+        "title": "Code Queens",
         "description": "Bridging the diversity gap in tech sector",
         "path": "/javascript-program",
         "category": "program"
       },
       {
-        "title": "Financial Literacy",
+        "title": "Money Wise Women",
         "description": "Guiding path to financial well-being",
         "path": "/financial-literacy",
         "category": "program"
       },
       {
-        "title": "Cultural Events",
+        "title": "Roots & Rhythm Festival",
         "description": "Celebrating culture and diversity",
         "path": "/cultural-events",
         "category": "program"
       },
       {
-        "title": "Disability Inclusion - Mental Health",
+        "title": "Mind Matters Circle",
         "description": "Supporting persons with disabilities and eradicating stigma surrounding mental illnesses",
         "path": "/mental-health",
         "category": "program"
       },
       {
-        "title": "Newcomers Settlement Program",
+        "title": "Welcome Home Settlement",
         "description": "Supporting newcomers in their new journey",
         "path": "/newcomers-settlement-program",
         "category": "program"
@@ -309,7 +309,7 @@
     "programs": [
       {
         "id": 1,
-        "title": "Youth Leadership",
+        "title": "RiseUp Youth Leaders",
         "icon": "ri-team-line",
         "link": "/youth-leadership",
         "color": "#3c1053",
@@ -333,7 +333,7 @@
       },
       {
         "id": 4,
-        "title": "Food Bank",
+        "title": "Golden Basket Food Bank",
         "icon": "ri-restaurant-line",
         "link": "/food-bank",
         "color": "#c9b037",
@@ -341,7 +341,7 @@
       },
       {
         "id": 5,
-        "title": "Women Empowerment",
+        "title": "Purple Rise Women's Empowerment",
         "icon": "ri-user-star-line",
         "link": "/women-empowerment",
         "color": "#3c1053",
@@ -349,7 +349,7 @@
       },
       {
         "id": 6,
-        "title": "JavaScript Program",
+        "title": "Code Queens",
         "icon": "ri-code-line",
         "link": "/javascript-program",
         "color": "#c9b037",

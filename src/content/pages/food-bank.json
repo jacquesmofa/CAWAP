@@ -11,17 +11,17 @@
   },
   "heroSectionUsingHeroFolder": {
     "label": "COMMUNITY SUPPORT",
-    "title": "CAWAP Food Bank",
+    "title": "Golden Basket Food Bank",
     "text": "Nourishing Our Community with Dignity, Compassion, and Hope",
     "url": "https://forms.gle/PVfPTUivUHr8tU9n9",
-    "link": "Register for Food Bank",
+    "link": "Register for the Golden Basket Food Bank",
     "link2": "Support Our Mission"
   },
   "whyWeExistSection": {
     "backgroundImage": "https://i.imgur.com/rY6UObw.jpeg",
     "heading": "Why We Exist",
     "text": "Food insecurity affects thousands of families in our community. Rising costs of living, unexpected job loss, medical emergencies, and systemic barriers can push anyone into a situation where they struggle to put food on the table.",
-    "text2": "CAWAP Food Bank was established to bridge this gap, ensuring that every person in our community has access to fresh, nutritious food regardless of their circumstances. We serve with compassion, respect, and cultural sensitivity.",
+    "text2": "Golden Basket Food Bank was established to bridge this gap, ensuring that every person in our community has access to fresh, nutritious food regardless of their circumstances. We serve with compassion, respect, and cultural sensitivity.",
     "text3": "2,500+",
     "text4": "Families Served Monthly",
     "text5": "12,500+",
@@ -31,19 +31,19 @@
   },
   "missionStatement": {
     "heading": "Our Mission: No One Goes Hungry",
-    "text": "At the Canadian and African Women Aid Program (CAWAP), we believe that access to nutritious food is a fundamental human right. Our Food Bank serves as a lifeline for families and individuals facing food insecurity, providing not just sustenance, but dignity, hope, and a pathway to stability.",
+    "text": "At the Canadian and African Women Aid Program (CAWAP), we believe that access to nutritious food is a fundamental human right. Our Golden Basket Food Bank serves as a lifeline for families and individuals facing food insecurity, providing not just sustenance, but dignity, hope, and a pathway to stability.",
     "image": "https://i.imgur.com/n3Jsz7o.jpeg",
-    "imageAlt": "Food Bank Volunteers",
+    "imageAlt": "Golden Basket Food Bank volunteers",
     "subheading": "Why We Exist",
     "text2": "Food insecurity affects thousands of families in our community. Rising costs of living, unexpected job loss, medical emergencies, and systemic barriers can push anyone into a situation where they struggle to put food on the table.",
-    "text3": "CAWAP Food Bank was established to bridge this gap, ensuring that every person in our community has access to fresh, nutritious food regardless of their circumstances. We serve with compassion, respect, and cultural sensitivity.",
+    "text3": "Golden Basket Food Bank was established to bridge this gap, ensuring that every person in our community has access to fresh, nutritious food regardless of their circumstances. We serve with compassion, respect, and cultural sensitivity.",
     "text4": "2,500+",
     "text5": "Families Served Monthly",
     "text6": "12,500+",
     "text7": "Meals Distributed Monthly"
   },
   "videoSectionWithActualVideo": {
-    "heading": "See Our Food Bank in Action",
+    "heading": "See the Golden Basket in Action",
     "text": "Watch how we serve our community with dignity and compassion every day."
   },
   "videoDisplayAlwaysShowVideo": {
@@ -53,7 +53,7 @@
     "text4": "Name it: 1.mp4"
   },
   "foodBankInPicturesPulls": {
-    "heading": "Food Bank in Pictures",
+    "heading": "Golden Basket in Pictures",
     "text": "See our food bank in action - from food sorting to distribution, witness the impact of community support through photos and videos",
     "label": " Photos",
     "label2": " Videos"
@@ -85,7 +85,7 @@
   },
   "whatWeProvide": {
     "heading": "What We Provide",
-    "text": "Our Food Bank offers a comprehensive range of nutritious food options and support services to meet the diverse needs of our community members.",
+    "text": "Our Golden Basket Food Bank offers a comprehensive range of nutritious food options and support services to meet the diverse needs of our community members.",
     "subheading": "Fresh Produce",
     "text2": "Weekly deliveries of fresh fruits, vegetables, and seasonal produce from local farms and partners.",
     "label": "Organic vegetables",
@@ -135,8 +135,8 @@
     "text9": "Leave with nutritious food and information about additional support services available."
   },
   "operatingHoursAndLocation": {
-    "subheading": "Food Bank Hours",
-    "label": "Food Bank Distribution",
+    "subheading": "Golden Basket Hours",
+    "label": "Golden Basket Distribution",
     "label2": "Every Friday",
     "label3": "12:00 PM - 4:00 PM",
     "label4": "Special Weekly Program",
@@ -148,7 +148,7 @@
     "link": "+1 (647) 581-5901",
     "text2": "Registration is required for food bank services.",
     "url": "https://forms.gle/PVfPTUivUHr8tU9n9",
-    "link2": "Register for Food Bank",
+    "link2": "Register for the Golden Basket Food Bank",
     "subheading2": "Visit Us",
     "text3": "Address",
     "text4": "101 West Drive, Unit 7",
@@ -161,14 +161,14 @@
     "emailLink": "mailto:cawap2025@gmail.com",
     "link4": "cawap2025@gmail.com",
     "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2886.234567890123!2d-79.7632!3d43.6532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDM5JzExLjUiTiA3OcKwNDUnNDcuNSJX!5e0!3m2!1sen!2sca!4v1234567890123!5m2!1sen!2sca",
-    "title": "CAWAP Food Bank Location"
+    "title": "Golden Basket Food Bank Location"
   },
   "impactStories": {
     "heading": "Stories of Hope & Transformation",
-    "text": "Real stories from community members whose lives have been touched by the CAWAP Food Bank.",
+    "text": "Real stories from community members whose lives have been touched by the Golden Basket Food Bank.",
     "image": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20smiling%20African%20Canadian%20woman%20in%20her%2030s%20with%20warm%20expression%20showing%20gratitude%20and%20hope%2C%20bright%20natural%20lighting%2C%20high%20quality%20headshot%20representing%20community%20member%20success%20story&width=200&height=200&seq=food-bank-testimonial-1&orientation=squarish",
     "imageAlt": "Sarah M.",
-    "text2": "\"When I lost my job, I didn't know how I would feed my children. CAWAP Food Bank not only provided us with nutritious food but treated us with such dignity and respect. They helped me get back on my feet.\"",
+    "text2": "\"When I lost my job, I didn't know how I would feed my children. Golden Basket Food Bank not only provided us with nutritious food but treated us with such dignity and respect. They helped me get back on my feet.\"",
     "text3": "Sarah M.",
     "text4": "Single Mother of Three",
     "image2": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20elderly%20African%20Canadian%20man%20in%20his%2060s%20with%20kind%20smile%20showing%20appreciation%20and%20dignity%2C%20warm%20natural%20lighting%2C%20high%20quality%20headshot%20representing%20senior%20community%20member&width=200&height=200&seq=food-bank-testimonial-2&orientation=squarish",

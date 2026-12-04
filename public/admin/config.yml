@@ -734,7 +734,7 @@ collections:
               - name: "title"
                 label: "Title"
                 required: false
-                widget: "string"
+                widget: "text"
               - name: "description"
                 label: "Description"
                 required: false
@@ -2911,7 +2911,7 @@ collections:
               - name: "text"
                 label: "Text"
                 required: false
-                widget: "string"
+                widget: "text"
               - name: "image"
                 label: "Image"
                 required: false

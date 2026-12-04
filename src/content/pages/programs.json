@@ -1,7 +1,7 @@
 {
   "programs": [
     {
-      "title": "Youth Leadership Program",
+      "title": "RiseUp Youth Leaders",
       "description": "Empowering young minds to become tomorrow's leaders through mentorship and skill development.",
       "icon": "ri-team-line",
       "link": "/youth-leadership",
@@ -22,7 +22,7 @@
       "image": "https://www.cawap.ca/wp-content/uploads/2024/12/heart-wise-seniors.jpg"
     },
     {
-      "title": "Children Summer Camp",
+      "title": "Sun Seekers Summer Camp",
       "description": "Fun and educational summer programs designed to inspire and engage children.",
       "icon": "ri-sun-line",
       "link": "/children-summer-camp",
@@ -36,42 +36,42 @@
       "image": "https://www.cawap.ca/wp-content/uploads/2024/12/sankofa-awards.jpg"
     },
     {
-      "title": "Food Bank",
+      "title": "Golden Basket Food Bank",
       "description": "Providing essential food support to families and individuals in need.",
       "icon": "ri-restaurant-line",
       "link": "/food-bank",
       "image": "https://www.cawap.ca/wp-content/uploads/2024/12/food-pantry.jpg"
     },
     {
-      "title": "Women Empowerment",
+      "title": "Purple Rise Women's Empowerment",
       "description": "Empowering women through education, skills training, and community support.",
       "icon": "ri-user-star-line",
       "link": "/women-empowerment",
       "image": "https://www.cawap.ca/wp-content/uploads/2024/12/women-empowerment.jpg"
     },
     {
-      "title": "JavaScript Program",
+      "title": "Code Queens",
       "description": "Equipping participants with essential coding skills for technology careers.",
       "icon": "ri-code-line",
       "link": "/javascript-program",
       "image": "https://www.cawap.ca/wp-content/uploads/2024/12/javascript-program.jpg"
     },
     {
-      "title": "Financial Literacy",
+      "title": "Money Wise Women",
       "description": "Building financial knowledge and skills for economic empowerment.",
       "icon": "ri-money-dollar-circle-line",
       "link": "/financial-literacy",
       "image": "https://www.cawap.ca/wp-content/uploads/2024/12/financial-literacy.jpg"
     },
     {
-      "title": "Cultural Events",
+      "title": "Roots & Rhythm Festival",
       "description": "Celebrating African heritage and culture through community events.",
       "icon": "ri-calendar-event-line",
       "link": "/cultural-events",
       "image": "https://www.cawap.ca/wp-content/uploads/2024/12/cultural-events.jpg"
     },
     {
-      "title": "Disability Inclusion - Mental Health",
+      "title": "Mind Matters Circle",
       "description": "Supporting persons with disabilities through advocacy, accessibility awareness, skills development, and inclusive programming while providing mental health resources and support.",
       "icon": "ri-mental-health-line",
       "link": "/mental-health",

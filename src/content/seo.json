@@ -7,7 +7,7 @@
     "image": "https://www.cawap.ca/media/hero/4.png",
     "imageWidth": 1600,
     "imageHeight": 1200,
-    "imageAlt": "Families and volunteers at the CAWAP Food Bank in Brampton"
+    "imageAlt": "Families and volunteers at the Golden Basket Food Bank in Brampton"
   },
   "pages": [
     {
@@ -72,8 +72,8 @@
     },
     {
       "path": "/youth-leadership",
-      "title": "Youth Leadership Program | CAWAP - Canadian and African Women Aid Program",
-      "description": "CAWAP's Youth Leadership program is dedicated to nurturing the potential of young people in Brampton and preparing them to lead.",
+      "title": "RiseUp Youth Leaders | CAWAP - Canadian and African Women Aid Program",
+      "description": "CAWAP's RiseUp Youth Leaders program is dedicated to nurturing the potential of young people in Brampton and preparing them to lead.",
       "image": ""
     },
     {
@@ -90,8 +90,8 @@
     },
     {
       "path": "/women-empowerment",
-      "title": "Women Empowerment | CAWAP - Canadian and African Women Aid Program",
-      "description": "Our Women Empowerment Program equips women with the skills, confidence and resources they need to excel.",
+      "title": "Purple Rise Women's Empowerment | CAWAP - Canadian and African Women Aid Program",
+      "description": "Our Purple Rise Women's Empowerment program equips women with the skills, confidence and resources they need to excel.",
       "image": ""
     },
     {
@@ -103,12 +103,12 @@
     {
       "path": "/food-bank",
       "title": "Food Bank in Brampton | CAWAP - Canadian and African Women Aid Program",
-      "description": "Free, nutritious food for Brampton families facing rising costs, job loss or medical emergencies. The CAWAP Food Bank serves 2,500+ families every month.",
+      "description": "Free, nutritious food for Brampton families facing rising costs, job loss or medical emergencies. The Golden Basket Food Bank serves 2,500+ families every month.",
       "image": "https://res.cloudinary.com/hxhakwbe/video/upload/so_2,c_fill,g_auto,w_1200,h_630,q_auto:good/v1794320903/WhatsApp_Video_2026-11-08_at_18.06.01_2_or9hfl.jpg"
     },
     {
       "path": "/financial-literacy",
-      "title": "Financial Literacy | CAWAP - Canadian and African Women Aid Program",
+      "title": "Money Wise Women: Financial Literacy | CAWAP - Canadian and African Women Aid Program",
       "description": "Financial literacy is the cornerstone of a secure, prosperous future. CAWAP's program guides community members on the path to managing money with confidence.",
       "image": ""
     },
@@ -120,13 +120,13 @@
     },
     {
       "path": "/children-summer-camp",
-      "title": "Children Summer Camp | CAWAP - Canadian and African Women Aid Program",
+      "title": "Sun Seekers Summer Camp | CAWAP - Canadian and African Women Aid Program",
       "description": "CAWAP believes every child deserves the joy and wonder of summer camp. Our inclusive camp welcomes children from across our community.",
       "image": ""
     },
     {
       "path": "/mental-health",
-      "title": "Disability Inclusion & Mental Health | CAWAP - Canadian and African Women Aid Program",
+      "title": "Mind Matters Circle: Disability Inclusion & Mental Health | CAWAP - Canadian and African Women Aid Program",
       "description": "Removing barriers, promoting dignity and independence, and ensuring equal opportunities for persons with disabilities to participate fully in community life.",
       "image": ""
     },
@@ -144,13 +144,13 @@
     },
     {
       "path": "/newcomers-settlement-program",
-      "title": "Newcomers Settlement Program | CAWAP - Canadian and African Women Aid Program",
+      "title": "Welcome Home Settlement | CAWAP - Canadian and African Women Aid Program",
       "description": "At CAWAP, we understand that starting a new life in a foreign land can be both exciting and challenging.",
       "image": ""
     },
     {
       "path": "/cultural-events",
-      "title": "Cultural Events | CAWAP - Canadian and African Women Aid Program",
+      "title": "Roots & Rhythm Festival | CAWAP - Canadian and African Women Aid Program",
       "description": "At CAWAP, we firmly believe that culture is not only an integral part of a person's identity but also a precious thread that weaves our communities together.",
       "image": ""
     }
