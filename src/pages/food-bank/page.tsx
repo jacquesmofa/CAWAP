@@ -7,6 +7,7 @@ import ScrollReveal from '../../components/effects/ScrollReveal';
 import { useMedia } from '../../context/MediaContext';
 import { Link } from 'react-router-dom';
 import copy from '../../content/pages/food-bank.json';
+import PartnerPhotos from '../../components/feature/PartnerPhotos';
 // Text, images and links: src/content/pages/food-bank.json (editable in the website editors).
 
 // ========================================
@@ -370,6 +371,8 @@ export default function FoodBankPage() {
             </div>
           </div>
         </section>
+
+        <PartnerPhotos {...copy.partnerSection} />
 
         {/* Video Section - WITH ACTUAL VIDEO DISPLAY */}
         <section className="py-20 bg-gradient-to-br from-gray-50 to-white">

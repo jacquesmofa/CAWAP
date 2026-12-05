@@ -213,5 +213,84 @@
     "phoneLink": "tel:+16475815901",
     "link": "Call Us Now",
     "link2": "Contact Us"
+  },
+  "partnerSection": {
+    "label": "Partnership",
+    "heading": "CAWAP is partnering with Sai Dham Food Bank",
+    "intro": "Golden Basket Food Bank works hand in hand with Sai Dham Food Bank to bring fresh produce, groceries and hot meals to families across Brampton and Peel.",
+    "featured": [
+      {
+        "src": "/media/partners/sai-dham-walk-team.jpg",
+        "alt": "CAWAP and Sai Dham Food Bank members standing together on a park lawn at a charity walk",
+        "caption": "A walk to stop hunger with our partner, Sai Dham Food Bank."
+      },
+      {
+        "src": "/media/partners/sai-dham-truck.jpg",
+        "alt": "Neighbours gathered beside the Sai Dham Food Bank truck during a food distribution",
+        "caption": "Sai Dham Food Bank, our partner, distributing food to families in our community."
+      }
+    ],
+    "items": [
+      {
+        "src": "/media/partners/walk-to-stop-hunger.jpg",
+        "alt": "Walkers cheering at the start of a charity walk in a park",
+        "caption": "Walking together to stop hunger."
+      },
+      {
+        "src": "/media/partners/food-distribution-line.jpg",
+        "alt": "Families waiting their turn at an outdoor food distribution",
+        "caption": "Families receiving groceries at a distribution day."
+      },
+      {
+        "src": "/media/partners/community-gathering.jpg",
+        "alt": "Community members seated together at an information session",
+        "caption": "Neighbours gathered for a community session."
+      },
+      {
+        "src": "/media/partners/fresh-produce.jpg",
+        "alt": "Crates of tomatoes, oranges and peppers ready to be shared",
+        "caption": "Fresh produce sorted and ready for families."
+      },
+      {
+        "src": "/media/partners/fresh-greens.jpg",
+        "alt": "Bundles of fresh leafy greens",
+        "caption": "Fresh greens for the week."
+      },
+      {
+        "src": "/media/partners/grocery-boxes.jpg",
+        "alt": "Boxes of groceries and peppers packed on a table",
+        "caption": "Grocery boxes packed by volunteers."
+      },
+      {
+        "src": "/media/partners/baked-goods.jpg",
+        "alt": "Trays of packaged bread and baked goods",
+        "caption": "Bread and baked goods shared with families."
+      },
+      {
+        "src": "/media/partners/hot-meals.jpg",
+        "alt": "Trays of rice, stew and grilled fish ready to serve",
+        "caption": "Hot meals prepared for the community."
+      },
+      {
+        "src": "/media/partners/pantry-tables.jpg",
+        "alt": "Tables of produce and groceries set up in a food bank hall",
+        "caption": "The pantry set up for a distribution day."
+      },
+      {
+        "src": "/media/partners/warehouse-stock.jpg",
+        "alt": "Pallets of donated food stacked in a warehouse",
+        "caption": "Donated food arriving at the warehouse."
+      },
+      {
+        "src": "/media/partners/warehouse-loading.jpg",
+        "alt": "A volunteer moving a pallet of produce in a warehouse",
+        "caption": "Volunteers moving produce for distribution."
+      },
+      {
+        "src": "/media/partners/pallet-delivery.jpg",
+        "alt": "A wrapped pallet of food boxes",
+        "caption": "A new delivery ready to unpack."
+      }
+    ]
   }
 }

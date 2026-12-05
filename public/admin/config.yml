@@ -1851,7 +1851,7 @@ collections:
                   - name: "imageAlt"
                     label: "Picture description (for blind visitors and social apps)"
                     required: false
-                    widget: "string"
+                    widget: "text"
                   - name: "heading"
                     label: "Heading"
                     required: false
@@ -3095,6 +3095,59 @@ collections:
                 label: "Link2"
                 required: false
                 widget: "string"
+          - name: "partnerSection"
+            label: "Partner section"
+            required: false
+            widget: "object"
+            fields:
+              - name: "label"
+                label: "Text"
+                required: false
+                widget: "string"
+              - name: "heading"
+                label: "Heading"
+                required: false
+                widget: "string"
+              - name: "intro"
+                label: "Intro"
+                required: false
+                widget: "text"
+              - name: "featured"
+                label: "Featured"
+                required: false
+                widget: "list"
+                summary: "{{fields.alt}}"
+                fields:
+                  - name: "src"
+                    label: "Src"
+                    required: false
+                    widget: "image"
+                  - name: "alt"
+                    label: "Alt"
+                    required: false
+                    widget: "string"
+                  - name: "caption"
+                    label: "Caption"
+                    required: false
+                    widget: "string"
+              - name: "items"
+                label: "Items"
+                required: false
+                widget: "list"
+                summary: "{{fields.alt}}"
+                fields:
+                  - name: "src"
+                    label: "Src"
+                    required: false
+                    widget: "image"
+                  - name: "alt"
+                    label: "Alt"
+                    required: false
+                    widget: "string"
+                  - name: "caption"
+                    label: "Caption"
+                    required: false
+                    widget: "string"
       - name: "page-trainings"
         label: "Trainings page (headings and text)"
         file: "src/content/pages/trainings.json"

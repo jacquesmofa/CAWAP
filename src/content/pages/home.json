@@ -29,8 +29,8 @@
   },
   "aboutSection": {
     "main": {
-      "image": "https://images.pexels.com/photos/8761343/pexels-photo-8761343.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "imageAlt": "CAWAP Community",
+      "image": "https://images.pexels.com/photos/4262426/pexels-photo-4262426.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "imageAlt": "Black friends celebrating together",
       "heading": "About CAWAP",
       "text": "Canadian and African Women Aid Program (CAWAP) is a not-for-profit/charitable organization that is set to empower Afro-Caribbean and Canadian women in building their skills, through economic development, advocacy, promoting their cultural diversity, gender equality, overcoming poverty and improving community accessibility through various programs and services.",
       "text2": "15+",
@@ -182,8 +182,8 @@
       "label2": "Location: 101 West Dr Unit C2, Brampton, ON",
       "label3": "647-581-5901",
       "link": "Register Online",
-      "image": "https://images.pexels.com/photos/7698016/pexels-photo-7698016.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "imageAlt": "A diverse team working together at computers"
+      "image": "https://images.pexels.com/photos/12903294/pexels-photo-12903294.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "imageAlt": "Young Black women learning digital skills on laptops"
     }
   },
   "trainingsSection": {
@@ -244,8 +244,8 @@
       "text8": "Years of Service"
     },
     "foodBankQuickLinkSection": {
-      "image": "https://images.pexels.com/photos/7156168/pexels-photo-7156168.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "imageAlt": "Golden Basket Food Bank",
+      "image": "/media/partners/food-distribution-line.jpg",
+      "imageAlt": "Families receiving groceries at a Golden Basket distribution day with our partner Sai Dham Food Bank",
       "heading": "Golden Basket Food Bank",
       "text": "Providing nutritious food assistance to families and individuals facing food insecurity. We serve our community with dignity, compassion, and respect.",
       "text2": "2,500+",
@@ -255,8 +255,8 @@
       "link": "Learn More About the Golden Basket Food Bank"
     },
     "disabilityInclusionProgramSubtleCard": {
-      "image": "https://images.pexels.com/photos/8777814/pexels-photo-8777814.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "imageAlt": "Disability Inclusion Program",
+      "image": "https://images.pexels.com/photos/8553334/pexels-photo-8553334.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "imageAlt": "Black community members sharing in a support circle",
       "heading": "Disability Inclusion Program",
       "text": "CAWAP supports persons with disabilities through advocacy, accessibility awareness, skills development, employment readiness, and inclusive programming. We are committed to building a society where every person is respected, empowered, included, and given the opportunity to thrive.",
       "label": "Learn More"
@@ -269,7 +269,7 @@
   "foodBankSpotlight": {
     "label": "Golden Basket Food Bank · For donors & partners",
     "heading": "Hunger is solvable. We see it every week.",
-    "intro": "Every week our Brampton food bank turns donations and partnerships into fresh groceries for families facing food insecurity, served with dignity, cultural respect and no judgement. A food visit is often a family's first step to everything else CAWAP offers: tax clinics, skills training, youth programs and mental-health support.",
+    "intro": "Every week our Brampton food bank turns donations and partnerships, including our partnership with Sai Dham Food Bank, into fresh groceries for families facing food insecurity, served with dignity, cultural respect and no judgement. A food visit is often a family's first step to everything else CAWAP offers: tax clinics, skills training, youth programs and mental-health support.",
     "statsNote": "Figures from the Golden Basket Food Bank.",
     "videosHeading": "Inside the food bank",
     "videos": [
