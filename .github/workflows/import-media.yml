@@ -18,12 +18,11 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
       - name: Copy the server's media folder (read-only on the server)
         env:
-          FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
           mkdir -p server-media
-          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 3; mirror --verbose=1 --parallel=4 media server-media; bye"
+          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" gator3095.hostgator.com -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 3; mirror --verbose=1 --parallel=4 media server-media; bye"
           echo "### Server media" >> $GITHUB_STEP_SUMMARY
           du -sh server-media | tee -a $GITHUB_STEP_SUMMARY
           find server-media -type f | sed 's#/[^/]*$##' | sort | uniq -c | tee -a $GITHUB_STEP_SUMMARY
