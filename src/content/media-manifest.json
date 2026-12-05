@@ -406,8 +406,32 @@
     "awards": {
       "name": "Awards & Recognition",
       "icon": "ri-award-line",
-      "description": "Sankofa Royale Awards and recognition ceremonies",
+      "description": "Sankofa Royale Awards: celebrating excellence and community leadership",
       "photos": [
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400203/VIKI7897_2_Custom_e5zgir.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400203/VIKI7914_Custom_rctgnu.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400211/VIKI8077_Custom_mukeva.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400211/VIKI8056_2_Custom_deckjt.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400220/VIKI8202_Custom_xyejnt.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400220/VIKI8219_1_Custom_myspne.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400220/VIKI8220_1_Custom_bytarx.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400220/VIKI8232_Custom_ki6ldg.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400209/VIKI8004_Custom_zht083.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400212/VIKI8103_Custom_pe0h29.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400209/VIKI8120_2_Custom_mozzd5.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400206/VIKI7991_Custom_ajtyrj.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400197/VIKI7742_Custom_z5mrtc.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400199/VIKI7850_2_Custom_b9obsh.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400204/VIKI7944_1_Custom_ob2km5.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400193/VIKI7588_Custom_x9xdja.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400191/VIKI7535_1_Custom_tcknpi.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400179/VIKI7358_Custom_m4jn6t.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400203/VIKI7920_1_Custom_jft4sh.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400204/VIKI7925_Custom_reiz3d.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400164/VIKI7131_Custom_yxn33y.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400163/VIKI7138_Custom_kw5wo7.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400175/VIKI7204_Custom_jyir6j.jpg",
+        "https://res.cloudinary.com/hxhakwbe/image/upload/c_limit,w_1600,q_auto,f_auto/v1795400168/VIKI7175_1_Custom_k4ibuo.jpg",
         "/media/gallery/awards/16.webp",
         "/media/gallery/awards/17.webp",
         "/media/gallery/awards/18.webp",
@@ -425,7 +449,11 @@
         "/media/gallery/awards/30.webp",
         "/media/gallery/awards/31.webp"
       ],
-      "videos": []
+      "videos": [],
+      "link": {
+        "label": "Visit the Sankofa Royale Awards",
+        "href": "https://sankofaroyaleaward.ca"
+      }
     },
     "official_videos": {
       "name": "Official Videos",

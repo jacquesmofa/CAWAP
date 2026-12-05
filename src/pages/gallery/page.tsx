@@ -4,7 +4,7 @@ import Header from '../../components/feature/Header';
 import Footer from '../../components/feature/Footer';
 import MasonryGallery from '../../components/feature/MasonryGallery';
 import Lightbox from '../../components/feature/Lightbox';
-import { useMedia, thumb } from '../../context/MediaContext';
+import { useMedia, thumb, poster } from '../../context/MediaContext';
 import copy from '../../content/pages/gallery.json';
 // Text, images and links: src/content/pages/gallery.json (editable in the website editors).
 
@@ -67,6 +67,11 @@ export default function GalleryPage() {
                     </p>
                   </div>
                 </div>
+                {category.link && (
+                  <a href={category.link.href} target="_blank" rel="noopener noreferrer" className="mb-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#3c1053] to-purple-600 px-6 py-3 font-semibold text-white shadow-lg transition-transform hover:scale-105">
+                    <i className="ri-award-line" aria-hidden="true"></i>{category.link.label}<i className="ri-external-link-line" aria-hidden="true"></i>
+                  </a>
+                )}
                 <div className="flex items-center text-gray-600 text-lg">
                   <i className="ri-folder-image-line mr-2"></i>
                   <span className="font-semibold">{allMedia.length}{copy.heroSection.label2}</span>
@@ -81,6 +86,7 @@ export default function GalleryPage() {
               <MasonryGallery
                 photos={category.photos || []}
                 videos={category.videos || []}
+                albumName={category.name}
                 onPhotoClick={handlePhotoClick}
               />
             </div>
@@ -136,15 +142,20 @@ export default function GalleryPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {Object.entries(categories).map(([key, category]) => {
                 const itemCount = category.allMedia?.length || 0;
-                const previewImages = (category.photos || []).slice(0, 4);
+                const previewImages = [
+                  ...(category.photos || []),
+                  ...(category.videos || []).map((v) => poster(v) || ''),
+                ].filter(Boolean).slice(0, 4);
+                const isVideoAlbum = (category.photos || []).length === 0 && (category.videos || []).length > 0;
 
                 return (
-                  <div
+                  <button
+                    type="button"
                     key={key}
                     onClick={() => handleCategoryClick(key)}
-                    className="group cursor-pointer"
+                    className="group flex h-full w-full cursor-pointer flex-col text-left focus:outline-none focus-visible:ring-4 focus-visible:ring-purple-300 rounded-2xl"
                   >
-                    <div className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-2">
+                    <div className="flex h-full w-full flex-col bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:-translate-y-2">
                       {/* Preview Grid */}
                       <div className="relative h-64 bg-gradient-to-br from-gray-100 to-gray-200 overflow-hidden">
                         {previewImages.length > 0 ? (
@@ -157,9 +168,6 @@ export default function GalleryPage() {
                                   decoding="async"
                                   alt={`${category.name} preview ${idx + 1}`}
                                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
-                                  onError={(e) => {
-                                    e.currentTarget.style.display = 'none';
-                                  }}
                                 />
                               </div>
                             ))}
@@ -169,11 +177,16 @@ export default function GalleryPage() {
                             <i className={`${category.icon} text-6xl text-gray-300`}></i>
                           </div>
                         )}
+                        {isVideoAlbum && (
+                          <span className="absolute inset-0 flex items-center justify-center" aria-hidden="true">
+                            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/90 shadow-xl"><i className="ri-play-fill ml-1 text-3xl text-[#3c1053]"></i></span>
+                          </span>
+                        )}
                         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                       </div>
 
                       {/* Category Info */}
-                      <div className="p-6">
+                      <div className="flex flex-1 flex-col p-6">
                         <div className="flex items-center mb-3">
                           <div className="w-12 h-12 bg-gradient-to-br from-[#3c1053] to-purple-600 rounded-xl flex items-center justify-center mr-4 shadow-md">
                             <i className={`${category.icon} text-2xl text-white`}></i>
@@ -187,7 +200,7 @@ export default function GalleryPage() {
                         <p className="text-gray-600 mb-4 line-clamp-2">
                           {category.description}
                         </p>
-                        <div className="flex items-center justify-between">
+                        <div className="mt-auto flex items-center justify-between">
                           <span className="text-sm font-semibold text-[#3c1053] flex items-center">
                             <i className="ri-folder-image-line mr-2"></i>
                             {itemCount}{copy.categoryInfo.label}</span>
@@ -196,7 +209,7 @@ export default function GalleryPage() {
                         </div>
                       </div>
                     </div>
-                  </div>
+                  </button>
                 );
               })}
             </div>

@@ -150,8 +150,8 @@ const SmartSearch = () => {
         aria-label={copy.smartSearch.searchButton.ariaLabel}
       >
         <i className="ri-search-line text-lg text-[#3c1053]"></i>
-        <span className="hidden md:inline text-sm text-gray-800 font-medium">{copy.smartSearch.searchButton.label}</span>
-        <span className="hidden lg:inline text-xs text-gray-600 ml-2 px-2 py-0.5 rounded bg-gray-100">{copy.smartSearch.searchButton.label2}</span>
+        <span className="hidden 2xl:inline text-sm text-gray-800 font-medium">{copy.smartSearch.searchButton.label}</span>
+        <span className="hidden 2xl:inline text-xs text-gray-600 ml-2 px-2 py-0.5 rounded bg-gray-100">{copy.smartSearch.searchButton.label2}</span>
       </button>
 
       {/* Search Modal */}

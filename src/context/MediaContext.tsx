@@ -14,6 +14,7 @@ interface GalleryAlbum {
   photos: string[];
   videos: string[];
   allMedia: string[];
+  link?: { label: string; href: string };
 }
 
 interface MediaAssets {
@@ -61,7 +62,8 @@ export function useMedia() {
 
 /** Small copy of a photo for grids and previews (full size is kept for the lightbox). */
 export function thumb(src: string): string {
-  if (/\/media\/.+\.webp$/i.test(src) && !/-sm\.webp$/i.test(src)) return src.replace(/\.webp$/i, '-sm.webp');
+  if (src.includes('res.cloudinary.com') && src.includes('/c_limit,w_1600,')) return src.replace('/c_limit,w_1600,', '/c_limit,w_640,');
+  if (/\/media\/.+\.webp$/i.test(src) && !/(-sm|\.poster)\.webp$/i.test(src)) return src.replace(/\.webp$/i, '-sm.webp');
   if (/\/media\/partners\/.+\.jpg$/i.test(src) && !/-800\.jpg$/i.test(src)) return src.replace(/\.jpg$/i, '-800.jpg');
   return src;
 }

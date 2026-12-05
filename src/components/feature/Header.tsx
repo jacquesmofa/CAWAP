@@ -48,35 +48,35 @@ const Header = () => {
         }`}
       >
         <nav className="w-full px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-20">
+          <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between gap-6">
             {/* Logo */}
-            <a href="/" className="flex items-center gap-3 cursor-pointer z-50">
+            <a href="/" className="flex shrink-0 items-center gap-3 cursor-pointer z-50">
               {!loading && assets ? (
                 <img 
                   src={assets.branding.logo_main} 
                   alt="CAWAP Logo" 
-                  className="h-16 w-16 object-contain"
+                  className="h-12 w-12 object-contain"
                 />
               ) : (
                 <div className="h-16 w-16 bg-gray-200 animate-pulse rounded-lg"></div>
               )}
-              <div className="flex flex-col">
-                <span className={`text-2xl font-bold transition-colors ${isScrolled ? 'text-[#26194f]' : 'text-white'}`}>
+              <div className="flex flex-col leading-tight">
+                <span className={`whitespace-nowrap text-2xl font-bold transition-colors ${isScrolled ? 'text-[#26194f]' : 'text-white'}`}>
                   {site.brandName}
                 </span>
-                <span className={`text-xs transition-colors ${isScrolled ? 'text-gray-600' : 'text-white/90'}`}>
+                <span className={`whitespace-nowrap text-xs transition-colors ${isScrolled ? 'text-gray-600' : 'text-white/90'}`}>
                   {site.tagline}
                 </span>
               </div>
             </a>
 
             {/* Desktop Navigation */}
-            <div className="hidden lg:flex items-center gap-8">
+            <div className="hidden xl:flex items-center gap-6 2xl:gap-7">
               {navigation.links.map((item) => (
                 <a
                   key={item.link}
                   href={item.link}
-                  className={`font-medium transition-colors cursor-pointer ${
+                  className={`inline-flex h-10 items-center whitespace-nowrap font-medium leading-none transition-colors cursor-pointer ${
                     isScrolled ? 'text-gray-700 hover:text-[#26194f]' : 'text-white hover:text-[#c9b037]'
                   }`}
                 >
@@ -91,7 +91,7 @@ const Header = () => {
                 onMouseLeave={() => setIsProgramsOpen(false)}
               >
                 <button
-                  className={`font-medium transition-colors flex items-center gap-1 cursor-pointer ${
+                  className={`inline-flex h-10 items-center gap-1 whitespace-nowrap font-medium leading-none transition-colors cursor-pointer ${
                     isScrolled ? 'text-gray-700 hover:text-[#26194f]' : 'text-white hover:text-[#c9b037]'
                   }`}
                 >
@@ -99,7 +99,7 @@ const Header = () => {
                   <i className={`ri-arrow-down-s-line transition-transform ${isProgramsOpen ? 'rotate-180' : ''}`}></i>
                 </button>
                 {isProgramsOpen && (
-                  <div className="absolute top-full left-[-200px] mt-2 w-[720px] bg-white rounded-lg shadow-xl py-4 px-2 z-50 grid grid-cols-3 gap-x-2">
+                  <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-[720px] bg-white rounded-lg shadow-xl py-4 px-2 z-50 grid grid-cols-3 gap-x-2">
                     {navigation.programLinks.map((item) => (
                       <a key={item.link} href={item.link} className="block px-4 py-2 text-gray-700 hover:bg-[#26194f]/10 hover:text-[#26194f] transition-colors cursor-pointer rounded-md">
                         {item.label}
@@ -113,7 +113,7 @@ const Header = () => {
                 <a
                   key={item.link}
                   href={item.link}
-                  className={`font-medium transition-colors cursor-pointer ${
+                  className={`inline-flex h-10 items-center whitespace-nowrap font-medium leading-none transition-colors cursor-pointer ${
                     isScrolled ? 'text-gray-700 hover:text-[#26194f]' : 'text-white hover:text-[#c9b037]'
                   }`}
                 >
@@ -128,7 +128,7 @@ const Header = () => {
                 onMouseLeave={() => setIsEventsOpen(false)}
               >
                 <button
-                  className={`font-medium transition-colors flex items-center gap-1 cursor-pointer ${
+                  className={`inline-flex h-10 items-center gap-1 whitespace-nowrap font-medium leading-none transition-colors cursor-pointer ${
                     isScrolled ? 'text-gray-700 hover:text-[#26194f]' : 'text-white hover:text-[#c9b037]'
                   }`}
                 >
@@ -163,9 +163,9 @@ const Header = () => {
             {/* Mobile Menu Button */}
             <button
               onClick={toggleMobileMenu}
-              className="lg:hidden text-3xl z-50 w-12 h-12 flex items-center justify-center cursor-pointer"
+              className="xl:hidden text-3xl z-50 w-12 h-12 flex items-center justify-center cursor-pointer"
             >
-              <i className={`${isMobileMenuOpen ? 'ri-close-line' : 'ri-menu-line'} text-black`}></i>
+              <i className={`${isMobileMenuOpen ? 'ri-close-line' : 'ri-menu-line'} ${isScrolled || isMobileMenuOpen ? 'text-[#26194f]' : 'text-white'}`}></i>
             </button>
           </div>
         </nav>
@@ -173,7 +173,7 @@ const Header = () => {
 
       {/* Mobile Menu Overlay */}
       {isMobileMenuOpen && (
-        <div className="fixed inset-0 bg-white z-40 lg:hidden overflow-y-auto">
+        <div className="fixed inset-0 bg-white z-40 xl:hidden overflow-y-auto">
           <div className="pt-24 px-6 pb-6">
             {/* Mobile Search & Language */}
             <div className="mb-6 space-y-3">

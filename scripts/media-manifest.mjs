@@ -29,6 +29,7 @@ for (const [key, c] of Object.entries(cfg.gallery || {})) {
     description: c.description || '',
     photos: [...added, ...found.photos],
     videos: found.videos,
+    ...(c.link ? { link: c.link } : {}),
   };
 }
 

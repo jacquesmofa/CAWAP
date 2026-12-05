@@ -9,7 +9,7 @@
       "link": "/about"
     },
     {
-      "label": "Golden Basket Food Bank",
+      "label": "Food Bank",
       "link": "/food-bank"
     }
   ],
@@ -102,7 +102,7 @@
     }
   ],
   "donateButton": {
-    "label": "Donate Now",
+    "label": "Donate",
     "link": "/donate"
   }
 }
