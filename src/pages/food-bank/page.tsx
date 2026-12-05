@@ -4,7 +4,7 @@ import Header from '../../components/feature/Header';
 import Footer from '../../components/feature/Footer';
 import DonationCTA from '../../components/feature/DonationCTA';
 import ScrollReveal from '../../components/effects/ScrollReveal';
-import { useMedia } from '../../context/MediaContext';
+import { useMedia, thumb, poster } from '../../context/MediaContext';
 import { Link } from 'react-router-dom';
 import copy from '../../content/pages/food-bank.json';
 import PartnerPhotos from '../../components/feature/PartnerPhotos';
@@ -35,7 +35,7 @@ export default function FoodBankPage() {
   // ========================================
   // 🎯 MEDIA CONTEXT - AUTO-NUMBERED SYSTEM
   // ========================================
-  const { assets, loading: mediaLoading } = useMedia();
+  const { assets } = useMedia();
   
   // ========================================
   // 🎬 GALLERY STATE MANAGEMENT
@@ -43,7 +43,6 @@ export default function FoodBankPage() {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [showAllMedia, setShowAllMedia] = useState(false);
-  const [validMedia, setValidMedia] = useState<GalleryMedia[]>([]);
   
   // ========================================
   // 🔍 ZOOM & PAN STATE (Mobile-like Experience)
@@ -61,10 +60,17 @@ export default function FoodBankPage() {
   const galleryUrls = assets?.gallery?.food_bank?.allMedia || [];
   
   // Get hero image from numbered hero folder
-  const heroImage = assets?.hero?.[0] || '/media/hero/1.png';
+  const heroImage = assets.hero[0] || '/media/partners/food-distribution-line.jpg';
   
   // Get first video from the gallery for the video section
-  const firstVideo = assets?.gallery?.food_bank?.videos?.[0] || assets?.videos?.[0] || null;
+  const firstVideo = assets.gallery.food_bank?.videos?.[0] || assets.videos[0] || null;
+
+  // Every file in the list exists (it is built from the repository), so nothing needs checking.
+  const validMedia: GalleryMedia[] = galleryUrls.map((url) => ({
+    url,
+    title: `Food Bank ${getMediaType(url) === 'video' ? 'Video' : 'Photo'}`,
+    type: getMediaType(url),
+  }));
 
   // ========================================
   // 🎬 GALLERY DISPLAY LOGIC
@@ -80,24 +86,6 @@ export default function FoodBankPage() {
   // 🎬 MEDIA VALIDATION HANDLERS
   // These handle the "Pro Secret" - hiding non-existent files
   // ========================================
-  const handleMediaLoad = (url: string) => {
-    setValidMedia(prev => {
-      if (prev.some(m => m.url === url)) return prev;
-      const newMedia: GalleryMedia = {
-        url,
-        title: `Food Bank ${getMediaType(url) === 'video' ? 'Video' : 'Photo'}`,
-        type: getMediaType(url)
-      };
-      const updated = [...prev, newMedia];
-      // Sort by original index to maintain order
-      return updated.sort((a, b) => galleryUrls.indexOf(a.url) - galleryUrls.indexOf(b.url));
-    });
-  };
-
-  const handleMediaError = () => {
-    // File doesn't exist - just ignore it (the "Pro Secret")
-  };
-
   // ========================================
   // 🎬 LIGHTBOX CONTROLS
   // ========================================
@@ -205,58 +193,13 @@ export default function FoodBankPage() {
     if (e.key === '0') resetZoom();
   };
 
-  // Show loading state
-  if (mediaLoading) {
-    return (
-      <div className="min-h-screen bg-white">
-        <Header />
-        <div className="flex items-center justify-center min-h-[60vh]">
-          <div className="text-center">
-            <div className="w-16 h-16 border-4 border-[#c9b037] border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
-            <p className="text-gray-600 text-lg">{copy.main.text}</p>
-          </div>
-        </div>
-        <Footer />
-      </div>
-    );
-  }
+
 
   return (
     <div className="min-h-screen bg-white">
       <Header />
 
-      {/* ========================================
-          🔍 HIDDEN MEDIA VALIDATORS
-          These check which numbered files actually exist
-          Files that don't exist are simply ignored
-          ======================================== */}
-      <div className="hidden">
-        {galleryUrls.map((url) => {
-          const type = getMediaType(url);
-          if (type === 'video') {
-            return (
-              <video
-                key={url}
-                src={url}
-                preload="metadata"
-                onLoadedMetadata={() => handleMediaLoad(url)}
-                onError={() => handleMediaError()}
-              />
-            );
-          }
-          return (
-            <img
-              key={url}
-              src={url}
-              onLoad={() => handleMediaLoad(url)}
-              onError={() => handleMediaError()}
-              alt=""
-            />
-          );
-        })}
-      </div>
-
-      {/* 🖼️ HERO SECTION - Using Hero Folder Images */}
+            {/* 🖼️ HERO SECTION - Using Hero Folder Images */}
       <section 
         className="relative h-[70vh] flex items-center justify-center text-white"
         style={{
@@ -346,6 +289,8 @@ export default function FoodBankPage() {
                     <img
                       src={copy.missionStatement.image}
                       alt={copy.missionStatement.imageAlt}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
                     />
                   </div>
@@ -392,17 +337,15 @@ export default function FoodBankPage() {
                     <video
                       className="w-full h-auto"
                       controls
-                      preload="metadata"
-                      poster={assets?.hero?.[1] || heroImage}
+                      preload="none"
+                      poster={poster(firstVideo) || heroImage}
                     >
                       <source src={firstVideo} type="video/mp4" />{copy.videoDisplayAlwaysShowVideo.text}</video>
                   ) : (
                     <div className="aspect-video flex items-center justify-center bg-gradient-to-br from-[#3c1053] to-[#5a1a7a]">
                       <div className="text-center text-white p-8">
                         <i className="ri-video-line text-6xl mb-4 opacity-50"></i>
-                        <p className="text-xl font-semibold mb-2">{copy.videoDisplayAlwaysShowVideo.text2}</p>
-                        <p className="text-white/70">{copy.videoDisplayAlwaysShowVideo.text3}</p>
-                        <p className="text-white/50 text-sm mt-2">{copy.videoDisplayAlwaysShowVideo.text4}</p>
+
                       </div>
                     </div>
                   )}
@@ -447,17 +390,19 @@ export default function FoodBankPage() {
                         >
                           <div className="aspect-[3/2] w-full h-full overflow-hidden">
                             {media.type === 'video' ? (
-                              <video
-                                src={media.url}
+                              <img
+                                src={poster(media.url)}
+                                alt={media.title}
+                                loading="lazy"
+                                decoding="async"
                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                                muted
-                                playsInline
-                                preload="metadata"
                               />
                             ) : (
                               <img
-                                src={media.url}
+                                src={thumb(media.url)}
                                 alt={media.title}
+                                loading="lazy"
+                                decoding="async"
                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                               />
                             )}

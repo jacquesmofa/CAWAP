@@ -1,28 +1,28 @@
 {
   "seniorsDayImages": [
     {
-      "url": "https://images.pexels.com/photos/7551609/pexels-photo-7551609.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "url": "/media/site/e416da6e82.webp",
       "alt": "A caregiver spending time with a Black senior"
     },
     {
-      "url": "https://images.pexels.com/photos/6590927/pexels-photo-6590927.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "url": "/media/site/df50e056e6.webp",
       "alt": "A caregiver spending time with a Black senior"
     },
     {
-      "url": "https://images.pexels.com/photos/7551620/pexels-photo-7551620.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "url": "/media/site/e1acaf312a.webp",
       "alt": "A caregiver spending time with a Black senior"
     },
     {
-      "url": "https://images.pexels.com/photos/6994806/pexels-photo-6994806.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "url": "/media/site/a249d02f5c.webp",
       "alt": "Food bank distribution for seniors"
     },
     {
-      "url": "https://images.pexels.com/photos/7983588/pexels-photo-7983588.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "url": "/media/site/b1526eecb0.webp",
       "alt": "Seniors receiving care packages"
     }
   ],
   "heroSection": {
-    "backgroundImage": "https://images.pexels.com/photos/1543765/pexels-photo-1543765.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "backgroundImage": "/media/site/1bc88badb2.webp",
     "heading": "Creating a Haven for Our Seniors",
     "text": "Our unwavering commitment is to create a secure and inclusive haven for seniors, where meaningful connections flourish, vibrant social activities abound, and knowledge on significant subjects expands.",
     "text2": "The Heart-Wise Seniors program recognizes the invaluable wisdom and experience of our senior community members. We provide a welcoming space where seniors can engage in social activities, continue learning, and maintain active, fulfilling lives.",

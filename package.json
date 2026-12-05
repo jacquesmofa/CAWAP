@@ -38,8 +38,8 @@
   "name": "react",
   "private": true,
   "scripts": {
-    "build": "vite build && node scripts/social-pages.mjs",
-    "dev": "vite",
+    "build": "node scripts/media-manifest.mjs && vite build && node scripts/social-pages.mjs",
+    "dev": "node scripts/media-manifest.mjs && vite",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "type-check": "tsc --noEmit --project tsconfig.app.json",

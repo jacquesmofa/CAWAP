@@ -559,7 +559,7 @@ const HomePage = () => {
 
             <div className="text-center mt-12">
               <a
-                href="/events"
+                href="/upcoming-events"
                 className="inline-block bg-gradient-to-r from-[#26194f] to-[#8e24aa] text-white px-8 py-3 rounded-full font-semibold hover:scale-105 transition-all duration-300 whitespace-nowrap cursor-pointer shadow-lg"
               >{copy.page.rightArrow.link2}</a>
             </div>

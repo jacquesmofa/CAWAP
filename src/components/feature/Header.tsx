@@ -56,9 +56,6 @@ const Header = () => {
                   src={assets.branding.logo_main} 
                   alt="CAWAP Logo" 
                   className="h-16 w-16 object-contain"
-                  onError={(e) => {
-                    e.currentTarget.src = 'https://i.imgur.com/pArmDNQ.png';
-                  }}
                 />
               ) : (
                 <div className="h-16 w-16 bg-gray-200 animate-pulse rounded-lg"></div>

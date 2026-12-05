@@ -24,7 +24,8 @@ const DonatePage = () => {
 
   // Use our custom Supabase hook - SAME pattern as contact form!
   // This hook handles: loading state, success/error messages, and database submission
-  const { submitToSupabase, isSubmitting, submitStatus } = useSupabaseSubmit();
+  const { submitData: submitToSupabase, submitting: isSubmitting, success: submitSuccess, error: submitError } = useSupabaseSubmit();
+  const submitStatus = submitSuccess ? 'success' : submitError ? 'error' : null;
 
   const predefinedAmounts = [25, 50, 100, 250, 500, 1000];
 

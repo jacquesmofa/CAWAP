@@ -4,7 +4,7 @@
     "name": "CAWAP - Canadian and African Women Aid Program",
     "url": "https://www.cawap.ca",
     "locale": "en_CA",
-    "image": "https://www.cawap.ca/media/hero/4.png",
+    "image": "https://www.cawap.ca/media/share/cawap.jpg",
     "imageWidth": 1600,
     "imageHeight": 1200,
     "imageAlt": "Families and volunteers at the Golden Basket Food Bank in Brampton"
@@ -104,7 +104,7 @@
       "path": "/food-bank",
       "title": "Food Bank in Brampton | CAWAP - Canadian and African Women Aid Program",
       "description": "Free, nutritious food for Brampton families facing rising costs, job loss or medical emergencies. The Golden Basket Food Bank serves 2,500+ families every month.",
-      "image": "https://res.cloudinary.com/hxhakwbe/video/upload/so_2,c_fill,g_auto,w_1200,h_630,q_auto:good/v1794320903/WhatsApp_Video_2026-11-08_at_18.06.01_2_or9hfl.jpg"
+      "image": "https://www.cawap.ca/media/share/918423661c.jpg"
     },
     {
       "path": "/financial-literacy",

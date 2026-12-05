@@ -24,7 +24,7 @@ const ChristmasEventPage = () => {
 
   // Get the Supabase submission function from our custom hook
   // This handles all the database saving logic for us
-  const { submitToSupabase, submitting, success, error } = useSupabaseSubmit();
+  const { submitData: submitToSupabase, submitting, success, error } = useSupabaseSubmit();
 
   // ========================================
   // FORM SUBMISSION HANDLER

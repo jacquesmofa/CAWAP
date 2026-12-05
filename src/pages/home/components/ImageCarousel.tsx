@@ -8,12 +8,10 @@ const ImageCarousel = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [failedImages, setFailedImages] = useState<Set<number>>(new Set());
 
-  // Combine all gallery photos into one array
-  const images = assets?.gallery 
-    ? Object.values(assets.gallery)
-        .flatMap(category => category.photos) // Get photos from each category
-        .filter(url => url && typeof url === 'string') // Ensure valid URLs
-    : [];
+  // A short rotation: the first few photos of each album (the full set lives in the Gallery).
+  const images = Object.values(assets.gallery)
+    .flatMap((category) => category.photos.slice(0, 3))
+    .filter((url) => url && typeof url === 'string');
 
   useEffect(() => {
     if (images.length === 0) return;
@@ -64,6 +62,7 @@ const ImageCarousel = () => {
                 <img
                   src={images[currentIndex]}
                   alt={`Community moment ${currentIndex + 1}`}
+                  decoding="async"
                   className="w-full h-full object-cover"
                   onError={() => handleImageError(currentIndex)}
                 />

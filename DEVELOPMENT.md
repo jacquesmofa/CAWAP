@@ -47,3 +47,11 @@ Everything client-facing is in `src/content/` and editable in both editors:
 - Never push without a passing build. Never commit secrets.
 - Design changes need the owner's approval; this site keeps its own brand identity, recorded in `brand-dna.md`.
 - Commits and pull requests: author is Jacques Mofa <245858745+jacquesmofa@users.noreply.github.com>. No co-author, session or tool attribution lines in commit messages or pull request descriptions (owner decision, 28 Nov 2026).
+
+## Photos and videos (5 Dec 2026)
+- Every photo and video now lives in this repository under `public/media` (copied from the server and from imgur, Pexels and Cloudinary on 5 Dec 2026). Nothing loads from outside services.
+- Photos are WebP: `<n>.webp` (up to 1600 px, used in the lightbox) and `<n>-sm.webp` (640 px, used in grids). Videos are H.264 MP4 (max 854 px, `+faststart`) with a `<n>.poster.webp` still; they load only when played.
+- `scripts/media-manifest.mjs` runs before every build and lists the real files per album into `src/content/media-manifest.json`. The site never guesses file names any more (it used to try 100 numbered files per album).
+- Album names, icons and descriptions: `public/media/site-assets.json`. To add photos, put `<n>.webp` and `<n>-sm.webp` in the album folder (or add a link under `addedPhotos`).
+- Removed from the gallery: stock pictures, logos, scanned documents, flyers showing dates, a Facebook screenshot and the "Cultural" album (it held only logos and stock images). The server originals are kept on the `media-import` branch, the outside pictures on `remote-import`.
+- Fixed: Donate and Christmas registration forms called a function that did not exist; the home "events" button pointed to a missing page.

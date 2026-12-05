@@ -92,7 +92,7 @@
     }
   ],
   "heroSection": {
-    "backgroundImage": "https://images.pexels.com/photos/27987139/pexels-photo-27987139.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "backgroundImage": "/media/site/a9008a8a36.webp",
     "title": "About CAWAP",
     "text": "Empowering Communities, Transforming Lives"
   },
@@ -128,7 +128,7 @@
     "text": "CAWAP programs focuses on human development and capacity building for the youths, women and seniors of our communities."
   },
   "founderSection": {
-    "image": "https://i.imgur.com/Vk7k4LU.png",
+    "image": "/media/site/674c27760e.webp",
     "imageAlt": "Rev. Irine Ashu PhD",
     "heading": "Meet Our Founder",
     "text": "Rev. Irine Ashu, PhD, is the founder and CEO of Canadian and African Women Aid Program (CAWAP). She is the pastor of Jesus Revival for All Nations. Her journey into philanthropism started in her native country, Cameroun where she formed the Community Aid Center. This was informed by her personal experiences and challenges growing up.",

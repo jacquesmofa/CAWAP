@@ -4,7 +4,7 @@ import Header from '../../components/feature/Header';
 import Footer from '../../components/feature/Footer';
 import MasonryGallery from '../../components/feature/MasonryGallery';
 import Lightbox from '../../components/feature/Lightbox';
-import { useMedia } from '../../context/MediaContext';
+import { useMedia, thumb } from '../../context/MediaContext';
 import copy from '../../content/pages/gallery.json';
 // Text, images and links: src/content/pages/gallery.json (editable in the website editors).
 
@@ -152,7 +152,9 @@ export default function GalleryPage() {
                             {previewImages.map((imgUrl, idx) => (
                               <div key={idx} className="relative overflow-hidden">
                                 <img
-                                  src={imgUrl}
+                                  src={thumb(imgUrl)}
+                                  loading="lazy"
+                                  decoding="async"
                                   alt={`${category.name} preview ${idx + 1}`}
                                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                                   onError={(e) => {

@@ -18,7 +18,7 @@
     "link2": "Support Our Mission"
   },
   "whyWeExistSection": {
-    "backgroundImage": "https://i.imgur.com/rY6UObw.jpeg",
+    "backgroundImage": "/media/site/36ecbf03b2.webp",
     "heading": "Why We Exist",
     "text": "Food insecurity affects thousands of families in our community. Rising costs of living, unexpected job loss, medical emergencies, and systemic barriers can push anyone into a situation where they struggle to put food on the table.",
     "text2": "Golden Basket Food Bank was established to bridge this gap, ensuring that every person in our community has access to fresh, nutritious food regardless of their circumstances. We serve with compassion, respect, and cultural sensitivity.",
@@ -32,7 +32,7 @@
   "missionStatement": {
     "heading": "Our Mission: No One Goes Hungry",
     "text": "At the Canadian and African Women Aid Program (CAWAP), we believe that access to nutritious food is a fundamental human right. Our Golden Basket Food Bank serves as a lifeline for families and individuals facing food insecurity, providing not just sustenance, but dignity, hope, and a pathway to stability.",
-    "image": "https://i.imgur.com/n3Jsz7o.jpeg",
+    "image": "/media/site/09fc2afc63.webp",
     "imageAlt": "Golden Basket Food Bank volunteers",
     "subheading": "Why We Exist",
     "text2": "Food insecurity affects thousands of families in our community. Rising costs of living, unexpected job loss, medical emergencies, and systemic barriers can push anyone into a situation where they struggle to put food on the table.",
@@ -48,9 +48,9 @@
   },
   "videoDisplayAlwaysShowVideo": {
     "text": "Your browser does not support the video tag.",
-    "text2": "Video Coming Soon",
-    "text3": "Upload a video to /media/gallery/food-bank/ or /media/videos/ folder",
-    "text4": "Name it: 1.mp4"
+    "text2": "",
+    "text3": "",
+    "text4": ""
   },
   "foodBankInPicturesPulls": {
     "heading": "Golden Basket in Pictures",
@@ -166,17 +166,17 @@
   "impactStories": {
     "heading": "Stories of Hope & Transformation",
     "text": "Real stories from community members whose lives have been touched by the Golden Basket Food Bank.",
-    "image": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20smiling%20African%20Canadian%20woman%20in%20her%2030s%20with%20warm%20expression%20showing%20gratitude%20and%20hope%2C%20bright%20natural%20lighting%2C%20high%20quality%20headshot%20representing%20community%20member%20success%20story&width=200&height=200&seq=food-bank-testimonial-1&orientation=squarish",
+    "image": "/media/site/b2b1cddb85.webp",
     "imageAlt": "Sarah M.",
     "text2": "\"When I lost my job, I didn't know how I would feed my children. Golden Basket Food Bank not only provided us with nutritious food but treated us with such dignity and respect. They helped me get back on my feet.\"",
     "text3": "Sarah M.",
     "text4": "Single Mother of Three",
-    "image2": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20elderly%20African%20Canadian%20man%20in%20his%2060s%20with%20kind%20smile%20showing%20appreciation%20and%20dignity%2C%20warm%20natural%20lighting%2C%20high%20quality%20headshot%20representing%20senior%20community%20member&width=200&height=200&seq=food-bank-testimonial-2&orientation=squarish",
+    "image2": "/media/site/a6cc77ac78.webp",
     "imageAlt2": "James K.",
     "text5": "\"As a senior on a fixed income, the rising cost of food was overwhelming. The volunteers here are like family. They remember my dietary needs and always have a kind word.\"",
     "text6": "James K.",
     "text7": "Retired Senior",
-    "image3": "https://readdy.ai/api/search-image?query=professional%20portrait%20of%20young%20African%20Canadian%20woman%20in%20her%2020s%20with%20hopeful%20smile%20showing%20resilience%20and%20determination%2C%20bright%20natural%20lighting%2C%20high%20quality%20headshot%20representing%20newcomer%20success%20story&width=200&height=200&seq=food-bank-testimonial-3&orientation=squarish",
+    "image3": "/media/site/0ff46b422a.webp",
     "imageAlt3": "Amina T.",
     "text8": "\"As a newcomer to Canada, finding culturally appropriate food was challenging. CAWAP understands our needs and provides food that feels like home. They've been a blessing to our family.\"",
     "text9": "Amina T.",

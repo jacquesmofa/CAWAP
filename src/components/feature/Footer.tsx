@@ -21,9 +21,6 @@ const Footer = () => {
                   src={assets.branding.logo_white || assets.branding.logo_main} 
                   alt="CAWAP Logo" 
                   className="h-12 w-12 object-contain"
-                  onError={(e) => {
-                    e.currentTarget.src = 'https://i.imgur.com/pArmDNQ.png';
-                  }}
                 />
               ) : (
                 <div className="h-12 w-12 bg-white/10 animate-pulse rounded-lg"></div>

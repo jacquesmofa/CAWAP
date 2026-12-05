@@ -70,7 +70,7 @@
     }
   ],
   "backgroundImage": {
-    "image": "https://images.pexels.com/photos/14831733/pexels-photo-14831733.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "image": "/media/site/e69814e1e7.webp",
     "imageAlt": "Volunteers and families with Santa at a winter gift giveaway",
     "title": "CAWAP Christmas Celebration",
     "text": "Spreading Joy, Love & Community Spirit",
@@ -115,7 +115,7 @@
     "placeholder5": "Number of children attending"
   },
   "volunteerCta": {
-    "image": "https://images.pexels.com/photos/14831647/pexels-photo-14831647.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "image": "/media/site/4cb8900437.webp",
     "imageAlt": "Volunteers sharing holiday gifts with Black families",
     "heading": "Volunteer with Us",
     "text": "Help make this Christmas special for families in our community. We need volunteers for setup, serving food, activities coordination, and more. Join our team and spread the holiday cheer!",

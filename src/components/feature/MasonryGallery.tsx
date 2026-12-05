@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Masonry from 'react-masonry-css';
 import copy from '../../content/shared.json';
+import { thumb, poster } from '../../context/MediaContext';
 // Text, images and links: src/content/shared.json (editable in the website editors).
 
 interface MasonryGalleryProps {
@@ -214,7 +215,8 @@ const LazyImage: React.FC<LazyImageProps> = ({
               </div>
             )}
             <img
-              src={photoUrl}
+              src={thumb(photoUrl)}
+              decoding="async"
               alt={`Gallery photo ${index + 1}`}
               className={`w-full h-auto object-cover transition-opacity duration-300 ${
                 imageLoaded ? 'opacity-100' : 'opacity-0'
@@ -259,7 +261,7 @@ const LazyVideo: React.FC<LazyVideoProps> = ({
   observerRef
 }) => {
   const videoRef = useRef<HTMLDivElement>(null);
-  const [videoLoaded, setVideoLoaded] = useState(false);
+  const [videoLoaded, setVideoLoaded] = useState(true); // poster shows straight away; the file only loads on play
 
   useEffect(() => {
     const element = videoRef.current;
@@ -286,14 +288,7 @@ const LazyVideo: React.FC<LazyVideoProps> = ({
       data-type="video"
       className="relative rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 bg-gray-900"
     >
-      {!isLoaded ? (
-        <div className="w-full h-64 bg-gradient-to-br from-gray-800 via-gray-700 to-gray-800 animate-pulse">
-          <div className="w-full h-full flex items-center justify-center">
-            <i className="ri-video-line text-5xl text-gray-600"></i>
-          </div>
-        </div>
-      ) : (
-        <>
+      <>
           {!videoLoaded && (
             <div className="absolute inset-0 bg-gradient-to-br from-gray-800 via-gray-700 to-gray-800 animate-pulse z-10">
               <div className="w-full h-full flex items-center justify-center">
@@ -304,16 +299,17 @@ const LazyVideo: React.FC<LazyVideoProps> = ({
           <video
             controls
             className="w-full h-auto"
-            preload="metadata"
+            preload="none"
+            poster={poster(videoUrl)}
             onLoadedMetadata={() => setVideoLoaded(true)}
+            onLoadStart={() => setVideoLoaded(true)}
             onError={() => {
               console.warn(`Video not found: ${videoUrl}`);
               onError(index);
             }}
           >
             <source src={videoUrl} type="video/mp4" />{copy.masonryGallery.photosSection.text}</video>
-        </>
-      )}
+      </>
     </div>
   );
 };

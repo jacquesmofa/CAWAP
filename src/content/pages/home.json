@@ -29,7 +29,7 @@
   },
   "aboutSection": {
     "main": {
-      "image": "https://images.pexels.com/photos/4262426/pexels-photo-4262426.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "image": "/media/site/679c180bb6.webp",
       "imageAlt": "Black friends celebrating together",
       "heading": "About CAWAP",
       "text": "Canadian and African Women Aid Program (CAWAP) is a not-for-profit/charitable organization that is set to empower Afro-Caribbean and Canadian women in building their skills, through economic development, advocacy, promoting their cultural diversity, gender equality, overcoming poverty and improving community accessibility through various programs and services.",
@@ -166,7 +166,7 @@
     "main": {
       "heading": "Founder's Message",
       "text": "Rev. Irine Ashu, PhD - Founder of CAWAP",
-      "image": "https://i.imgur.com/Vk7k4LU.png",
+      "image": "/media/site/674c27760e.webp",
       "imageAlt": "Rev. Irine Ashu, PhD",
       "subheading": "Rev Irine Ashu PhD",
       "text2": "Founder & CEO, CAWAP",
@@ -182,7 +182,7 @@
       "label2": "Location: 101 West Dr Unit C2, Brampton, ON",
       "label3": "647-581-5901",
       "link": "Register Online",
-      "image": "https://images.pexels.com/photos/12903294/pexels-photo-12903294.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "image": "/media/site/406e518eff.webp",
       "imageAlt": "Young Black women learning digital skills on laptops"
     }
   },
@@ -255,7 +255,7 @@
       "link": "Learn More About the Golden Basket Food Bank"
     },
     "disabilityInclusionProgramSubtleCard": {
-      "image": "https://images.pexels.com/photos/8553334/pexels-photo-8553334.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "image": "/media/site/c80638537e.webp",
       "imageAlt": "Black community members sharing in a support circle",
       "heading": "Disability Inclusion Program",
       "text": "CAWAP supports persons with disabilities through advocacy, accessibility awareness, skills development, employment readiness, and inclusive programming. We are committed to building a society where every person is respected, empowered, included, and given the opportunity to thrive.",
@@ -275,19 +275,19 @@
     "videos": [
       {
         "title": "Distribution day",
-        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794320903/WhatsApp_Video_2026-11-08_at_18.06.01_2_or9hfl.mp4"
+        "video": "/media/site/9ba8167994.mp4"
       },
       {
         "title": "Volunteers at work",
-        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794320904/WhatsApp_Video_2026-11-08_at_18.45.55_sdmsqf.mp4"
+        "video": "/media/site/d818b103ae.mp4"
       },
       {
         "title": "Families served with dignity",
-        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794320899/WhatsApp_Video_2026-11-08_at_18.45.52_1_xjc4mf.mp4"
+        "video": "/media/site/bf25c55c76.mp4"
       },
       {
         "title": "Community BBQ",
-        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794320899/WhatsApp_Video_2026-11-08_at_18.45.51_oxebtu.mp4"
+        "video": "/media/site/16dbdd5c1c.mp4"
       }
     ],
     "howHeading": "How your support travels",
