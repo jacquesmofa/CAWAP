@@ -252,11 +252,6 @@ collections:
         file: "public/media/site-assets.json"
         format: "json"
         fields:
-          - name: "baseUrl"
-            label: "Media address"
-            required: false
-            hint: "Do not change unless the website address changes."
-            widget: "string"
           - name: "branding"
             label: "Branding"
             required: false
@@ -270,14 +265,6 @@ collections:
                 label: "Logo white"
                 required: false
                 widget: "image"
-              - name: "favicon"
-                label: "Favicon"
-                required: false
-                widget: "string"
-              - name: "social_card"
-                label: "Social card"
-                required: false
-                widget: "image"
           - name: "hero"
             label: "Hero"
             required: false
@@ -286,130 +273,6 @@ collections:
               - name: "path"
                 label: "Server folder (inside /media)"
                 required: false
-                widget: "string"
-              - name: "count"
-                label: "How many numbered files are on the server"
-                required: false
-                hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                widget: "number"
-              - name: "ext"
-                label: "File type of the numbered files"
-                required: false
-                hint: "e.g. png, jpg, mp4, pdf"
-                widget: "string"
-          - name: "programs"
-            label: "Programs"
-            required: false
-            widget: "object"
-            fields:
-              - name: "path"
-                label: "Server folder (inside /media)"
-                required: false
-                widget: "string"
-              - name: "count"
-                label: "How many numbered files are on the server"
-                required: false
-                hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                widget: "number"
-              - name: "ext"
-                label: "File type of the numbered files"
-                required: false
-                hint: "e.g. png, jpg, mp4, pdf"
-                widget: "string"
-          - name: "events"
-            label: "Events"
-            required: false
-            widget: "object"
-            fields:
-              - name: "path"
-                label: "Server folder (inside /media)"
-                required: false
-                widget: "string"
-              - name: "count"
-                label: "How many numbered files are on the server"
-                required: false
-                hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                widget: "number"
-              - name: "ext"
-                label: "File type of the numbered files"
-                required: false
-                hint: "e.g. png, jpg, mp4, pdf"
-                widget: "string"
-          - name: "flyers"
-            label: "Flyers"
-            required: false
-            widget: "object"
-            fields:
-              - name: "path"
-                label: "Server folder (inside /media)"
-                required: false
-                widget: "string"
-              - name: "count"
-                label: "How many numbered files are on the server"
-                required: false
-                hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                widget: "number"
-              - name: "ext"
-                label: "File type of the numbered files"
-                required: false
-                hint: "e.g. png, jpg, mp4, pdf"
-                widget: "string"
-          - name: "trainings"
-            label: "Trainings"
-            required: false
-            widget: "object"
-            fields:
-              - name: "path"
-                label: "Server folder (inside /media)"
-                required: false
-                widget: "string"
-              - name: "count"
-                label: "How many numbered files are on the server"
-                required: false
-                hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                widget: "number"
-              - name: "ext"
-                label: "File type of the numbered files"
-                required: false
-                hint: "e.g. png, jpg, mp4, pdf"
-                widget: "string"
-          - name: "documents"
-            label: "Documents"
-            required: false
-            widget: "object"
-            fields:
-              - name: "path"
-                label: "Server folder (inside /media)"
-                required: false
-                widget: "string"
-              - name: "count"
-                label: "How many numbered files are on the server"
-                required: false
-                hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                widget: "number"
-              - name: "ext"
-                label: "File type of the numbered files"
-                required: false
-                hint: "e.g. png, jpg, mp4, pdf"
-                widget: "string"
-          - name: "videos"
-            label: "Videos"
-            required: false
-            widget: "object"
-            fields:
-              - name: "path"
-                label: "Server folder (inside /media)"
-                required: false
-                widget: "string"
-              - name: "count"
-                label: "How many numbered files are on the server"
-                required: false
-                hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                widget: "number"
-              - name: "ext"
-                label: "File type of the numbered files"
-                required: false
-                hint: "e.g. png, jpg, mp4, pdf"
                 widget: "string"
           - name: "gallery"
             label: "Gallery"
@@ -429,11 +292,6 @@ collections:
                     label: "Server folder (inside /media)"
                     required: false
                     widget: "string"
-                  - name: "count"
-                    label: "How many numbered files are on the server"
-                    required: false
-                    hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                    widget: "number"
                   - name: "icon"
                     label: "Icon"
                     required: false
@@ -466,11 +324,6 @@ collections:
                     label: "Server folder (inside /media)"
                     required: false
                     widget: "string"
-                  - name: "count"
-                    label: "How many numbered files are on the server"
-                    required: false
-                    hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                    widget: "number"
                   - name: "icon"
                     label: "Icon"
                     required: false
@@ -503,11 +356,6 @@ collections:
                     label: "Server folder (inside /media)"
                     required: false
                     widget: "string"
-                  - name: "count"
-                    label: "How many numbered files are on the server"
-                    required: false
-                    hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                    widget: "number"
                   - name: "icon"
                     label: "Icon"
                     required: false
@@ -540,11 +388,6 @@ collections:
                     label: "Server folder (inside /media)"
                     required: false
                     widget: "string"
-                  - name: "count"
-                    label: "How many numbered files are on the server"
-                    required: false
-                    hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                    widget: "number"
                   - name: "icon"
                     label: "Icon"
                     required: false
@@ -577,11 +420,6 @@ collections:
                     label: "Server folder (inside /media)"
                     required: false
                     widget: "string"
-                  - name: "count"
-                    label: "How many numbered files are on the server"
-                    required: false
-                    hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                    widget: "number"
                   - name: "icon"
                     label: "Icon"
                     required: false
@@ -601,43 +439,20 @@ collections:
                       label: "Item"
                       required: false
                       widget: "image"
-              - name: "cultural"
-                label: "Cultural"
-                required: false
-                widget: "object"
-                fields:
-                  - name: "name"
-                    label: "Name"
+                  - name: "link"
+                    label: "Link"
                     required: false
-                    widget: "string"
-                  - name: "path"
-                    label: "Server folder (inside /media)"
-                    required: false
-                    widget: "string"
-                  - name: "count"
-                    label: "How many numbered files are on the server"
-                    required: false
-                    hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                    widget: "number"
-                  - name: "icon"
-                    label: "Icon"
-                    required: false
-                    hint: "Icon name, e.g. fas fa-users (fontawesome.com) or ri-heart-pulse-line (remixicon.com)."
-                    widget: "string"
-                  - name: "description"
-                    label: "Description"
-                    required: false
-                    widget: "string"
-                  - name: "addedPhotos"
-                    label: "Added photos (upload here)"
-                    required: false
-                    hint: "Photos uploaded here appear first in this category. Keep each under 2 MB."
-                    widget: "list"
-                    field:
-                      name: "item"
-                      label: "Item"
-                      required: false
-                      widget: "image"
+                    hint: "A page like /about or a full https:// address."
+                    widget: "object"
+                    fields:
+                      - name: "label"
+                        label: "Text"
+                        required: false
+                        widget: "string"
+                      - name: "href"
+                        label: "Href"
+                        required: false
+                        widget: "string"
               - name: "official_videos"
                 label: "Official videos"
                 required: false
@@ -651,11 +466,6 @@ collections:
                     label: "Server folder (inside /media)"
                     required: false
                     widget: "string"
-                  - name: "count"
-                    label: "How many numbered files are on the server"
-                    required: false
-                    hint: "Files named 1.png, 2.png ... in the folder below (uploaded by FTP)."
-                    widget: "number"
                   - name: "icon"
                     label: "Icon"
                     required: false
@@ -1958,7 +1768,7 @@ collections:
                   - name: "video"
                     label: "Video"
                     required: false
-                    widget: "image"
+                    widget: "string"
               - name: "howHeading"
                 label: "How heading"
                 required: false
@@ -3148,6 +2958,41 @@ collections:
                     label: "Caption"
                     required: false
                     widget: "string"
+          - name: "distributionDay"
+            label: "Distribution day"
+            required: false
+            widget: "object"
+            fields:
+              - name: "heading"
+                label: "Heading"
+                required: false
+                widget: "string"
+              - name: "text"
+                label: "Text"
+                required: false
+                widget: "text"
+              - name: "playLabel"
+                label: "Play label"
+                required: false
+                widget: "string"
+              - name: "videos"
+                label: "Videos"
+                required: false
+                widget: "list"
+                summary: "{{fields.title}}"
+                fields:
+                  - name: "video"
+                    label: "Video"
+                    required: false
+                    widget: "image"
+                  - name: "title"
+                    label: "Title"
+                    required: false
+                    widget: "string"
+                  - name: "cover"
+                    label: "Cover"
+                    required: false
+                    widget: "number"
       - name: "page-trainings"
         label: "Trainings page (headings and text)"
         file: "src/content/pages/trainings.json"
@@ -3308,7 +3153,7 @@ collections:
               - name: "text"
                 label: "Text"
                 required: false
-                widget: "text"
+                widget: "string"
               - name: "link"
                 label: "Link"
                 required: false
@@ -3449,7 +3294,7 @@ collections:
               - name: "text2"
                 label: "Text2"
                 required: false
-                widget: "text"
+                widget: "string"
               - name: "link"
                 label: "Link"
                 required: false

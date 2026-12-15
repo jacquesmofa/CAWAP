@@ -355,6 +355,39 @@ export default function FoodBankPage() {
           </div>
         </section>
 
+        {/* Distribution day clips (moved here from the NCCSD site, Dec 2026). Played from Cloudinary only when pressed. */}
+        {copy.distributionDay?.videos?.length > 0 && (
+          <section className="py-20 bg-[#3c1053] text-white">
+            <div className="container mx-auto px-4">
+              <ScrollReveal>
+                <div className="text-center mb-12 max-w-3xl mx-auto">
+                  <h2 className="text-4xl font-bold mb-4">{copy.distributionDay.heading}</h2>
+                  <p className="text-lg text-white/80">{copy.distributionDay.text}</p>
+                </div>
+              </ScrollReveal>
+              <ul className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto">
+                {copy.distributionDay.videos.map((v) => (
+                  <li key={v.video}>
+                    <figure>
+                      <video
+                        className="w-full aspect-[4/5] object-cover rounded-2xl bg-black shadow-xl"
+                        controls
+                        preload="none"
+                        playsInline
+                        poster={v.video.replace('/video/upload/', `/video/upload/so_${v.cover},w_640,h_800,c_fill,q_auto,f_auto/`).replace(/\.(mp4|mov|webm)$/i, '.jpg')}
+                        aria-label={`${copy.distributionDay.playLabel}: ${v.title}`}
+                      >
+                        <source src={v.video.replace('/video/upload/', '/video/upload/c_limit,w_960,q_auto,vc_auto/')} type="video/mp4" />
+                      </video>
+                      <figcaption className="mt-3 text-center font-semibold">{v.title}</figcaption>
+                    </figure>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        )}
+
         {/* FOOD BANK IN PICTURES - PULLS FROM MAIN GALLERY food_bank */}
         <section className="py-20 bg-white">
           <div className="container mx-auto px-4">

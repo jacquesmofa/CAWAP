@@ -292,5 +292,32 @@
         "caption": "A new delivery ready to unpack."
       }
     ]
+  },
+  "distributionDay": {
+    "heading": "A distribution day, from the line to the tables",
+    "text": "Families wait out the snow, the doors open and carts fill up at the tables. Press play on any clip.",
+    "playLabel": "Play video",
+    "videos": [
+      {
+        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428773/WhatsApp_Video_2026-11-08_at_18.15.22_j6n1bh.mp4",
+        "title": "Lining up in the snow",
+        "cover": 25
+      },
+      {
+        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428945/WhatsApp_Video_2026-11-08_at_18.15.02_kagnbg.mp4",
+        "title": "Doors open",
+        "cover": 25
+      },
+      {
+        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428814/WhatsApp_Video_2026-11-08_at_18.15.21_1_q2yis2.mp4",
+        "title": "At the tables",
+        "cover": 25
+      },
+      {
+        "video": "https://res.cloudinary.com/hxhakwbe/video/upload/v1794428760/WhatsApp_Video_2026-11-08_at_18.15.21_wqhosn.mp4",
+        "title": "Carts and crates",
+        "cover": 25
+      }
+    ]
   }
 }
