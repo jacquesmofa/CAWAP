@@ -16,7 +16,6 @@ export default function PartnerPhotos({ label, heading, intro, featured, items }
           {featured.map((it) => (
             <figure key={it.src} className="overflow-hidden rounded-2xl bg-white shadow-sm">
               <img src={it.src} srcSet={`${small(it.src)} 800w, ${it.src} 1600w`} sizes="(min-width: 768px) 50vw, 100vw" alt={it.alt} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" />
-              <figcaption className="px-5 py-4 text-base font-semibold text-gray-800">{it.caption}</figcaption>
             </figure>
           ))}
         </div>
@@ -24,7 +23,6 @@ export default function PartnerPhotos({ label, heading, intro, featured, items }
           {items.map((it) => (
             <figure key={it.src} className="overflow-hidden rounded-xl bg-white shadow-sm">
               <img src={small(it.src)} alt={it.alt} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover" />
-              <figcaption className="px-3 py-2.5 text-sm text-gray-700">{it.caption}</figcaption>
             </figure>
           ))}
         </div>
