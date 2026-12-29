@@ -51,6 +51,10 @@ Options -Indexes -MultiViews
 # built code has a unique name per version and is kept for a year;
 # photos and videos are kept for a week.
 <IfModule mod_headers.c>
+  # Pictures and films are kept by the browser for a month, so the next pages open faster
+  <FilesMatch "\.(webp|avif|jpe?g|png|svg|ico|mp4)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
   Header always set X-Frame-Options "SAMEORIGIN"
   <FilesMatch "\.(html)$">
     Header set Cache-Control "no-cache"
