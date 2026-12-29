@@ -51,6 +51,7 @@ Options -Indexes -MultiViews
 # built code has a unique name per version and is kept for a year;
 # photos and videos are kept for a week.
 <IfModule mod_headers.c>
+  Header always set X-Frame-Options "SAMEORIGIN"
   <FilesMatch "\.(html)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>

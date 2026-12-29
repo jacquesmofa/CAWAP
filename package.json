@@ -27,6 +27,7 @@
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
     "jiti": "^2.6.1",
+    "playwright-core": "^1.66.1",
     "postcss": "^8.5.6",
     "source-map": "^0.7.6",
     "tailwindcss": "^3.4.17",
@@ -38,7 +39,7 @@
   "name": "react",
   "private": true,
   "scripts": {
-    "build": "node scripts/media-manifest.mjs && vite build && node scripts/social-pages.mjs",
+    "build": "node scripts/media-manifest.mjs && vite build && node scripts/social-pages.mjs && node scripts/prerender.mjs",
     "dev": "node scripts/media-manifest.mjs && vite",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
