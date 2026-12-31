@@ -740,7 +740,7 @@ export default function FoodBankPage() {
         <section className="py-20 bg-white">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
-              <div className="grid md:grid-cols-2 gap-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                 <ScrollReveal>
                   <div className="bg-gradient-to-br from-[#3c1053] to-[#5a1a7a] p-10 rounded-2xl text-white shadow-2xl">
                     <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mb-6">
@@ -798,7 +798,7 @@ export default function FoodBankPage() {
                         <i className="fas fa-envelope text-[#c9b037] text-xl mt-1"></i>
                         <div>
                           <div className="font-semibold text-gray-800 mb-1">{copy.operatingHoursAndLocation.text8}</div>
-                          <a href={copy.operatingHoursAndLocation.emailLink} className="text-gray-600 hover:text-[#c9b037]">{copy.operatingHoursAndLocation.link4}</a>
+                          <a href={copy.operatingHoursAndLocation.emailLink} className="[overflow-wrap:anywhere] text-gray-600 hover:text-[#c9b037]">{copy.operatingHoursAndLocation.link4}</a>
                         </div>
                       </div>
                     </div>
