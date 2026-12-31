@@ -45,6 +45,9 @@ button, a, input, select, textarea {
 /* Prevent content from breaking viewport */
 img, video, iframe, embed, object {
   max-width: 100%;
+}
+/* Only pictures and videos keep their own proportions. Maps and embedded documents fill their box. */
+img, video {
   height: auto;
 }
 
